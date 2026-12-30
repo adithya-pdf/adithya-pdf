@@ -11,7 +11,7 @@ IT student at **Vasavi College of Engineering, Hyderabad** — building with Pyt
 
 ### 🏆 Competitive programming & hackathons
 - [Codeforces: dandere](https://codeforces.com/profile/dandere) — **Expert** (peak 1724) · ICPC & IICPC Regionalist
-- **1st** at DEMUX 2.0 & Innovasia · **Top 3** at Tinkerer's Lab, IIT Hyderabad
+- **1st** at DEMUX 2.0 & Innovasia · **Top 2** at Tinkerer's Lab, IIT Hyderabad
 - **2nd** at Convergence · **3rd** at Winter Coding Contest (VNR VJIET)
 <br clear="all" />
 
